@@ -9,5 +9,6 @@ export default defineConfig({
     outDir: 'dist',
     assetsDir: 'assets',
   },
-  base: 'Health_and_Fitness_Agent', // Use relative paths for static deployment
+  base: '/Health_and_Fitness_Agent/', // Use relative paths for static deployment
 })
+
