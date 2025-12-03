@@ -10,10 +10,9 @@ This is a React-Vite frontend application that integrates directly with a Python
 - Responsive design
 - Health and fitness focused AI responses
 
-## Demo Preview
-```
+## Demo Preview: 
 https://mrtusharkumar.github.io/Health_and_Fitness_Agent/
-```
+
 ## Setup
 
 1. Install dependencies:
@@ -79,4 +78,5 @@ AI-Chatbot/
 - Vite
 - TailwindCSS
 - Direct HTTP API calls for backend integration
+
 
